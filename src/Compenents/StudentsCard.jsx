@@ -7,11 +7,11 @@ const StudentsCard = ({ data }) => {
       name: dt.name,
       math: dt.marks.math,
       english: dt.marks.english,
-      science: dt.science,
+      science: dt.marks.science,
       history: dt.marks.history,
     };
 //     const avg = (student.math + student.english + student.science + student.history) /4;
-//   console.log(avg);
+    //   console.log(avg);
     return student;
   });
 
@@ -43,10 +43,10 @@ const StudentsCard = ({ data }) => {
 <LineChart height={400} width={400} data={markChartData}>
     <XAxis dataKey="name"></XAxis>
   <YAxis ></YAxis>
-  <Line dataKey="math" fill="green"></Line>
-  <Line dataKey="english" fill="yellow"></Line>
-  <Line dataKey="science" fill="red"></Line>
-  <Line dataKey="history" fill="blue"></Line>
+  <Line  type="monotone" dataKey="math" stroke="green"></Line>
+  <Line  type="monotone" dataKey="english" stroke="yellow"></Line>
+  <Line  type="monotone" dataKey="science" stroke="red"></Line>
+  <Line  type="monotone" dataKey="history" stroke="blue"></Line>
 
 
 </LineChart>
