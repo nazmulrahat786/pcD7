@@ -17,7 +17,7 @@ const StudentsCard = ({ data }) => {
 
 
 
-  return <div>
+  return <div className="grid grid-cols-1 gap-10 md:grid-cols-2 items-center mx-auto justify-around my-14 ">
 
 
 

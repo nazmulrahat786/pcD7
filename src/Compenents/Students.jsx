@@ -7,8 +7,8 @@ const Students = ({ StudentDatas }) => {
 
 
   return (
-    <div>
-      <h1>Students Result Report</h1>
+    <div className="flex flex-col justify-center items-center ">
+      <h1 className="text-center font-bold text-2xl">Students Result Report</h1>
      
         <StudentsCard data={data}  ></StudentsCard>
     
