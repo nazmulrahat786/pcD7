@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Rahim Ahmed",
+    "marks": {
+      "math": 85,
+      "english": 78,
+      "science": 92,
+      "history": 74
+    }
+  },
+  {
+    "id": 2,
+    "name": "Karim Hasan",
+    "marks": {
+      "math": 67,
+      "english": 72,
+      "science": 70,
+      "history": 68
+    }
+  },
+  {
+    "id": 3,
+    "name": "Nusrat Jahan",
+    "marks": {
+      "math": 90,
+      "english": 88,
+      "science": 94,
+      "history": 91
+    }
+  }
+]
